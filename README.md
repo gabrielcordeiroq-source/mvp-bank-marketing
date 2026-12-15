@@ -31,7 +31,7 @@ Um banco português fez campanhas de telemarketing entre maio de 2008 e novembro
 
 ## Como executar
 
-1. Abra o notebook no Google Colab: https://colab.research.google.com/drive/1ucumpJjVvwqdmOk76xUMK5E7uQTOd--M?usp=sharing
+1. Abra o notebook no Google Colab: https://colab.research.google.com/drive/1l3eZNP-5KEleekyKJeX7tekzbCr12IDX?usp=sharing
    A versão deste repositório também abre direto no Colab:
    https://colab.research.google.com/github/gabrielcordeiroq-source/mvp-bank-marketing/blob/main/MVP_Bank_Marketing.ipynb
 2. Use **Ambiente de execução > Executar tudo**.
